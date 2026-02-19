@@ -1,0 +1,21 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/slider_container"
+    android:layout_width="match_parent"
+    android:layout_height="250dp"
+    android:orientation="horizontal"
+    android:padding="10dp"
+    android:gravity="center_vertical"
+    android:background="#DDD">
+
+    <ProgressBar
+        android:id="@+id/slider_track"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="0dp"
+        android:layout_height="10dp"
+        android:layout_weight="1"
+        android:rotation="270"
+        android:max="100"
+        android:progress="50"
+        android:progressDrawable="@drawable/vertical_progress" />
+</LinearLayout>
